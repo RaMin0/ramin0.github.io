@@ -7,7 +7,7 @@ first_name: Ramy
 last_name: Aboulnaga
 alternate_names: [RaMin0, Ramy Aboul Naga]
 username: RaMin0
-headline: Seasoned Software Engineer (Go & Ruby)
+headline: Seasoned Software Engineer (Go, Ruby & AI)
 job_title: Lead Software Engineer
 career_start_year: 2008
 location:
@@ -48,7 +48,7 @@ skills: [Go, Ruby, Ruby on Rails, Node.js, TypeScript, Python, Java, React, Post
 profiles:
   - { name: GitHub, url: "https://github.com/ramin0" }
   - { name: LinkedIn, url: "https://linkedin.com/in/ramin0" }
-  - { name: YouTube, url: "https://youtube.com/RamyAboulNaga" }
+  - { name: YouTube, url: "https://www.youtube.com/@RamyAboulNaga" }
   - { name: Google Scholar, url: "https://scholar.google.com/citations?user=Ky4QF-AAAAAJ" }
   - { name: ORCID, url: "https://orcid.org/0000-0002-6532-6728" }
   - { name: X, url: "https://x.com/ramin0" }
