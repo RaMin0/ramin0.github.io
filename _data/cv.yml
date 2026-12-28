@@ -14,7 +14,7 @@ location:
   city: Copenhagen
   country: Denmark
   country_code: DK
-open_to_opportunities: true
+open_to_opportunities: false
 # Continues "<name> (also known as ...)" in llms.txt.
 about: >-
   is a software engineer with a background in backend and platform engineering: payments at Inpay, a
