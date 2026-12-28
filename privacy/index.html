@@ -6,12 +6,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
     <script defer src="//betterlytics.io/analytics.js" data-site-id="ramy-mcunq4b7" data-server-url="https://betterlytics.io/track" data-web-vitals="true"></script>
-    <script defer src="//www.googletagmanager.com/gtag/js?id=UA-43833299-5"></script>
     <script type="text/javascript">
+      if (location.hostname === 'ramy.aboulna.ga') {
+        const gtagScript = document.createElement('script'); gtagScript.async = true; gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-9CJJZ79D72'; document.head.appendChild(gtagScript);
+      }
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
       gtag('js', new Date());
-      gtag('config', 'UA-43833299-5');
+      gtag('config', 'G-9CJJZ79D72');
     </script>
     <link rel="dns-prefetch" href="//betterlytics.io" />
     <link rel="dns-prefetch" href="//www.googletagmanager.com" />
@@ -19,8 +21,8 @@
     <meta name="author" content="Ramy Aboulnaga" />
     <meta name="description" content="Privacy Policy" />
     <meta name="keywords" content="privacy policy, data protection, GDPR, data collection, user privacy, personal information, cookies, privacy statement, data usage, information security, user data, consent, data processing" />
-    <meta name="robots" content="index, follow" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="robots" content="noindex, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#252525" />
     <link rel="canonical" href="https://ramy.aboulna.ga/privacy/" />
     <link rel="apple-touch-icon" sizes="57x57" href="/apple-touch-icon-57x57.png" />
@@ -32,6 +34,7 @@
     <link rel="apple-touch-icon" sizes="76x76" href="/apple-touch-icon-76x76.png" />
     <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon-152x152.png" />
     <meta name="apple-touch-fullscreen" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="RaMin0" />
