@@ -1,0 +1,22 @@
+{%- assign _cv = site.data.cv -%}
+{%- assign _current = _cv.experience | first -%}
+{%- capture _bio -%}{% include bio.html %}{%- endcapture -%}
+{%- assign _school = _cv.education | first -%}
+{
+        "@type": "Person",
+        "@id": "{{ _cv.url }}/#person",
+        "name": {{ _cv.name | jsonify }},
+        "givenName": {{ _cv.first_name | jsonify }},
+        "familyName": {{ _cv.last_name | jsonify }},
+        "alternateName": {{ _cv.alternate_names | jsonify }},
+        "url": {{ _cv.url | jsonify }},
+        "image": {{ _cv.image | jsonify }},
+        "jobTitle": {{ _cv.job_title | jsonify }},
+        "description": {{ _bio | strip | jsonify }},
+        "worksFor": { "@type": "Organization", "name": {{ _current.company | jsonify }}, "url": {{ _current.url | jsonify }} },
+        "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": {{ _cv.location.city | jsonify }}, "addressCountry": {{ _cv.location.country_code | jsonify }} } },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "German University in Cairo", "url": {{ _school.school_url | jsonify }} },
+        "knowsLanguage": [{% for l in _cv.languages %}{% for n in l.names %}{{ n | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+        "knowsAbout": {{ _cv.skills | jsonify }},
+        "sameAs": [{% for p in _cv.profiles %}{{ p.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+      }

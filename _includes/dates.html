@@ -1,0 +1,4 @@
+{%- comment -%}Usage: include dates.html job=job → "Jan 2019 – Feb 2024" (or "Mar 2024 – Present"){%- endcomment -%}
+{%- assign _s = include.job.start | append: '-01' | date: '%b %Y' -%}
+{%- if include.job.end -%}{%- assign _e = include.job.end | append: '-01' | date: '%b %Y' -%}{%- else -%}{%- assign _e = 'Present' -%}{%- endif -%}
+{{ _s }} – {{ _e }}

@@ -1,0 +1,13 @@
+{%- comment -%}Usage: include duration.html job=job → "5 yrs, 2 mos". Current roles are measured to the build date.{%- endcomment -%}
+{%- assign _s = include.job.start | append: '' -%}
+{%- if include.job.end -%}{%- assign _e = include.job.end | append: '' -%}{%- else -%}{%- assign _e = site.time | date: '%Y-%m' -%}{%- endif -%}
+{%- assign _sy = _s | slice: 0, 4 | plus: 0 -%}{%- assign _sm = _s | slice: 5, 2 | plus: 0 -%}
+{%- assign _ey = _e | slice: 0, 4 | plus: 0 -%}{%- assign _em = _e | slice: 5, 2 | plus: 0 -%}
+{%- assign _months = _ey | minus: _sy | times: 12 | plus: _em | minus: _sm | plus: 1 -%}
+{%- assign _y = _months | divided_by: 12 -%}{%- assign _m = _months | modulo: 12 -%}
+{%- capture _out -%}
+{%- if _y > 0 -%}{{ _y }} yr{% if _y != 1 %}s{% endif %}{%- endif -%}
+{%- if _y > 0 and _m > 0 -%}, {% endif -%}
+{%- if _m > 0 -%}{{ _m }} mo{% if _m != 1 %}s{% endif %}{%- endif -%}
+{%- endcapture -%}
+{{ _out }}

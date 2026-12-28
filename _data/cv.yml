@@ -1,0 +1,192 @@
+# Single source of truth for CV facts.
+# Used by: cv/index.html, cv/index.md, index.html (meta + JSON-LD), llms.txt.
+# Dates are YYYY-MM. Omit `end` for a current role.
+
+name: Ramy Aboulnaga
+first_name: Ramy
+last_name: Aboulnaga
+alternate_names: [RaMin0, Ramy Aboul Naga]
+username: RaMin0
+headline: Seasoned Software Engineer (Go & Ruby)
+job_title: Lead Software Engineer
+career_start_year: 2008
+location:
+  city: Copenhagen
+  country: Denmark
+  country_code: DK
+open_to_opportunities: true
+# Continues "<name> (also known as ...)" in llms.txt.
+about: >-
+  is a software engineer with a background in backend and platform engineering: payments at Inpay, a
+  petabyte-scale data platform at A.P. Moller - Maersk, and earlier roles at startups and companies in
+  Cairo, Egypt. He holds an M.Sc. and a B.Sc. in Computer Engineering from the German University in Cairo.
+url: https://ramy.aboulna.ga
+cv_url: https://ramy.aboulna.ga/cv/
+image: https://ramy.aboulna.ga/ramy-aboul-naga.jpg
+
+summary: >-
+  Seasoned software engineering leader with over __YEARS__ years of experience architecting and delivering
+  high-performance, scalable web apps and platforms. Adept at transitioning legacy systems into modern,
+  microservices-based architectures, driving cloud adoption, and integrating AI into the software development
+  lifecycle. Proven track record of mentoring cross-functional teams, leading complex projects across multiple
+  geographies, and collaborating with stakeholders to align technical strategies with business goals. Passionate
+  about building robust, innovative solutions in dynamic, global environments.
+
+# HTML version of the summary (bold keywords). Keep the wording identical to `summary`.
+summary_html: >-
+  Seasoned software engineering leader with over <strong>__YEARS__ years</strong> of experience <strong>architecting</strong>
+  and <strong>delivering</strong> high-performance, scalable <strong>web apps and platforms</strong>. Adept at transitioning
+  legacy systems into modern, <strong>microservices-based architectures</strong>, driving <strong>cloud adoption</strong>,
+  and integrating <strong>AI</strong> into the <strong>software development lifecycle</strong>. Proven track record of
+  <strong>mentoring</strong> cross-functional teams, <strong>leading</strong> complex projects across multiple geographies,
+  and collaborating with stakeholders to align <strong>technical strategies</strong> with <strong>business goals</strong>.
+  Passionate about building robust, innovative solutions in dynamic, <strong>global environments</strong>.
+
+skills: [Go, Ruby, Ruby on Rails, Node.js, TypeScript, Python, Java, React, PostgreSQL, MySQL, MariaDB, MongoDB, Redis,
+  Docker, Kubernetes, AWS, GCP, Azure, CI/CD, Microservices, System Architecture, AI-assisted software development]
+
+profiles:
+  - { name: GitHub, url: "https://github.com/ramin0" }
+  - { name: LinkedIn, url: "https://linkedin.com/in/ramin0" }
+  - { name: YouTube, url: "https://youtube.com/RamyAboulNaga" }
+  - { name: Google Scholar, url: "https://scholar.google.com/citations?user=Ky4QF-AAAAAJ" }
+  - { name: ORCID, url: "https://orcid.org/0000-0002-6532-6728" }
+  - { name: X, url: "https://x.com/ramin0" }
+  - { name: Facebook, url: "https://facebook.com/ramy.naga" }
+  - { name: Instagram, url: "https://instagram.com/ramin0" }
+  - { name: TikTok, url: "https://www.tiktok.com/@ramin0_" }
+
+experience:
+  - id: inpay
+    company: Inpay
+    url: https://inpay.com
+    location: Copenhagen, DK
+    title: Lead Software Engineer
+    start: 2024-03
+    bullets:
+      - <strong>Drove</strong> the adoption of <strong>AI-assisted tooling</strong> across the software development lifecycle, enabling more efficient <strong>engineering workflows</strong> and collaboration across teams.
+      - <strong>Owned</strong> technical direction and architectural decisions within the squad, ensuring <strong>scalable</strong>, <strong>secure</strong>, and <strong>compliant delivery</strong> across initiatives.
+      - <strong>Collaborated</strong> with Product Owners, Head of Development, and System Architect to <strong>scope</strong>, <strong>estimate</strong>, and <strong>deliver solutions</strong> aligned with product and company roadmaps.
+      - <strong>Elevated</strong> engineering quality through <strong>strong technical standards</strong>, code reviews, testing strategies, and continuous delivery improvements.
+      - <strong>Architected</strong> and <strong>executed</strong> the migration of over 40M transactions to a structured v2 with <strong>zero downtime</strong>, ensuring enhanced system <strong>reliability and performance</strong>.
+      - <strong>Enhanced</strong> and <strong>maintained</strong> critical payment and collections applications while introducing new features aligned with evolving <strong>consumer and business needs</strong>.
+      - <strong>Represented</strong> the engineering team in <strong>cross-departmental discussions</strong> and demos, collaborating with senior peers and solution architects to align <strong>technical strategies</strong>.
+      - <strong>Coordinated</strong> with <strong>third-party providers</strong> to align <strong>integration requirements</strong> and ensure <strong>on-time delivery</strong> in a fast-paced environment.
+    tags: [tech-lead, ai-dlc, system-architecture, software-design, release-management, ruby, rails, go, react-js, mariadb, redis, gitlab, ci-cd]
+
+  - id: maersk
+    company: A.P. Moller - Maersk
+    url: https://maersk.com
+    location: Copenhagen, DK
+    title: Senior Software Engineer
+    start: 2019-01
+    end: 2024-02
+    bullets:
+      - <strong>Designed</strong> and built “Maestro,” a data platform from the ground up serving <strong>petabytes</strong> of data via <strong>centralized RESTful APIs</strong> to thousands of internal users and external customers.
+      - <strong>Developed</strong> a comprehensive <strong>data pipeline</strong> to extract, transform, and consolidate legacy data into a single source of truth, <strong>enabling</strong> robust <strong>analytics and reporting</strong>.
+      - <strong>Implemented</strong> a multi-tool portal offering <strong>low- and no-code solutions</strong> across DevOps, self-service analytics, data transformation, governance, and API integration.
+      - <strong>Spearheaded</strong> technical <strong>workshops</strong> and <strong>community events</strong> (e.g., organizing Go meetups) to elevate team expertise and integrate <strong>innovative practices</strong> within the engineering community.
+    tags: [go, java, python, bash, hadoop, react-js, kubernetes, azure, webapps, databricks, datalake, eventhub, postgresql, redis, github-actions, jenkins]
+
+  - id: breadfast
+    company: Breadfast
+    url: https://breadfast.com
+    location: Cairo, EG
+    title: Staff Software Engineer
+    start: 2017-01
+    end: 2018-12
+    bullets:
+      - <strong>Coordinated</strong> with on-prem hosting partners to ensure <strong>production readiness</strong> and robust <strong>monitoring</strong> of <strong>high-availability</strong> platforms.
+      - <strong>Led</strong> security remediation efforts post-<strong>penetration testing</strong>, reinforcing application and <strong>infrastructure security standards</strong> including PCI-DSS 3.2 compliance.
+      - <strong>Developed</strong> tooling and partnered with <strong>cross-functional</strong> teams to resolve issues, <strong>streamline</strong> integrations, and <strong>maintain</strong> rigorous <strong>quality standards</strong> across deliverables.
+      - <strong>Collaborated</strong> with engineering management on <strong>professional development</strong> and <strong>performance assessments</strong> of engineering teams.
+    tags: [node-js, typescript, go, react-js, mysql, datadog, infosec, devops]
+
+  - id: swvl
+    company: Swvl
+    url: https://swvl.com
+    location: Cairo, EG
+    title: Staff Software Engineer
+    start: 2016-02
+    end: 2016-12
+    bullets:
+      - <strong>Enabled</strong> <strong>multi-tenancy</strong> across microservices, both at the application and database layers, contributing to enhanced system <strong>modularity and scalability</strong>.
+      - <strong>Led</strong> the decomposition of monolithic APIs into <strong>maintainable microservices</strong>, driving improved maintainability and development speed.
+      - <strong>Acted</strong> as a technical reference and <strong>mentor</strong>, facilitating pair programming, code reviews, and technical sessions to uplift team expertise.
+    tags: [node-js, go, python, bash, kubernetes, helm, gcp, gke, aws, mongodb, postgresql, datadog, sentry, jenkins]
+
+  - id: arqam
+    company: ArqamFC
+    url: https://arqamfc.com
+    location: Cairo, EG
+    title: Lead Software Engineer
+    start: 2015-05
+    end: 2016-01
+    bullets:
+      - <strong>Revamped</strong> core infrastructure and API services to improve <strong>performance and responsiveness</strong> for data collection and portal management.
+      - <strong>Mentored</strong> team members and served as a technical authority, ensuring smooth <strong>migration</strong> to updated system versions and technologies.
+    tags: [go, python, postgresql, ec2, rds, kubernetes, gitlab, ci-cd]
+
+  - id: robusta
+    company: Robusta
+    url: https://robustastudio.com
+    location: Cairo, EG
+    title: Senior Software Engineer
+    start: 2013-12
+    end: 2015-04
+    bullets:
+      - <strong>Developed</strong> backend solutions for <strong>SaaS</strong> platforms (Limopedia and LetsApp) enabling rapid deployment and <strong>white-labeled customizations</strong> for clients.
+      - <strong>Built</strong> internal tools for high-profile clients to manage <strong>operational workflows</strong> effectively.
+    tags: [ruby, rails, mysql, mongodb, redis]
+
+  - id: etisalat
+    company: Etisalat Misr
+    url: https://etisalat.eg
+    location: Cairo, EG
+    title: System Analyst
+    start: 2013-01
+    end: 2013-11
+    bullets:
+      - <strong>Designed</strong> and generated BI reports using Teradata, SAP BusinessObjects, and SQL, transforming <strong>business needs</strong> into actionable <strong>technical requirements</strong>.
+    tags: [sql, java, business-objects, crystal-reports, info-view]
+
+  - id: mash
+    company: mash, Ltd
+    url: https://bit.ly/mashltd
+    location: Cairo, EG
+    title: Software Engineer, Co-founder
+    start: 2008-06
+    end: 2012-12
+    bullets:
+      - <strong>Led</strong> end-to-end development of multiple high-impact Ruby on Rails projects, <strong>managing</strong> a team of software engineers and directly liaising with <strong>clients and project stakeholders</strong>.
+      - <strong>Delivered</strong> innovative digital solutions across diverse projects, emphasizing <strong>agile development</strong> and rapid deployment.
+    tags: [ruby, rails, php, mysql, mongodb, redis, elasticsearch]
+
+education:
+  - id: msc
+    degree: M.Sc. in Computer Engineering
+    year: 2017
+    school: German University in Cairo (GUC)
+    school_url: https://guc.edu.eg
+    location: Cairo, EG
+    notes:
+      - label: Master Thesis
+        html: '&ldquo;<a href="https://doi.org/10.1007/978-3-030-20915-5_1">Indoor Localization using Cluster Analysis</a>&rdquo; using Go and OpenCV (Grade A).'
+        text: '"Indoor Localization using Cluster Analysis" (https://doi.org/10.1007/978-3-030-20915-5_1) using Go and OpenCV (Grade A).'
+  - id: bsc
+    degree: B.Sc. in Computer Engineering
+    year: 2012
+    school: German University in Cairo (GUC)
+    school_url: https://guc.edu.eg
+    location: Cairo, EG
+    notes:
+      - label: Cumulative GPA
+        html: 3.61/4.0 (Grade A, Ranked 9th).
+        text: 3.61/4.0 (Grade A, Ranked 9th).
+      - label: Bachelor Thesis
+        html: '&ldquo;Head and Eye-Tracking&rdquo; using C/C++ and OpenCV (Grade A).'
+        text: '"Head and Eye-Tracking" using C/C++ and OpenCV (Grade A).'
+
+languages:
+  - { level: Native, names: [Arabic] }
+  - { level: Fluent, names: [English] }

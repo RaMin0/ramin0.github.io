@@ -1,0 +1,5 @@
+{%- comment -%}One-line bio shared by meta descriptions, JSON-LD and llms.txt.{%- endcomment -%}
+{%- assign _cv = site.data.cv -%}
+{%- assign _current = _cv.experience | first -%}
+{%- assign _years = site.time | date: '%Y' | minus: _cv.career_start_year -%}
+{{ _cv.headline }} with {{ _years }}+ years of experience, based in {{ _cv.location.city }}, {{ _cv.location.country }}. {{ _current.title }} at {{ _current.company }}.{% if _cv.open_to_opportunities %} Open to new opportunities.{% endif %}

@@ -1,0 +1,5 @@
+url: https://ramy.aboulna.ga
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor

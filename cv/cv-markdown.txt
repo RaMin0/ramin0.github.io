@@ -1,0 +1,47 @@
+---
+permalink: /cv/index.md
+---
+{%- assign cv = site.data.cv -%}
+{%- capture bio -%}{% include bio.html %}{%- endcapture -%}
+{%- assign years = site.time | date: '%Y' | minus: cv.career_start_year | append: '' -%}
+# {{ cv.name }} — CV
+
+{{ bio | strip }}
+
+- Location: {{ cv.location.city }}, {{ cv.location.country }}
+- Also known as: {{ cv.alternate_names | join: ', ' }}
+- Website: {{ cv.url }}
+- CV (HTML): {{ cv.cv_url }}
+{%- for p in cv.profiles %}{% if p.name == 'LinkedIn' or p.name == 'GitHub' %}
+- {{ p.name }}: {{ p.url }}{% endif %}{% endfor %}
+- Contact: email and phone are on {{ cv.cv_url }} (rendered by JavaScript to deter spam).
+
+## Summary
+
+{{ cv.summary | replace: '__YEARS__', years }}
+
+## Experience
+{% for job in cv.experience %}
+### {{ job.title }}, {{ job.company }} ({{ job.location }})
+
+{% include dates.html job=job %} ({% include duration.html job=job %}{% unless job.end %} as of {{ site.time | date: '%b %Y' }}{% endunless %})
+{% for b in job.bullets %}
+- {{ b | strip_html }}{% endfor %}
+
+Technologies: {{ job.tags | join: ', ' }}
+{% endfor %}
+## Education
+{% for e in cv.education %}
+### {{ e.degree }}, {{ e.year }}
+
+{{ e.school }}, {{ e.location }}
+{% for n in e.notes %}
+- {{ n.label }}: {{ n.text }}{% endfor %}
+{% endfor %}
+## Languages
+{% for l in cv.languages %}
+- {{ l.level }}: {{ l.names | join: ', ' }}{% endfor %}
+
+## Skills
+
+{{ cv.skills | join: ', ' }}
